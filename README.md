@@ -1,5 +1,9 @@
 # 🔢 Gerador de Tabuada em JavaScript (Método While)
 
+[![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/pt-BR/docs/Web/HTML)
+[![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)](https://developer.mozilla.org/pt-BR/docs/Web/CSS)
+[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/pt-BR/docs/Web/JavaScript)
+
 Projeto educacional desenvolvido para gerar automaticamente a tabuada de um número informado pelo usuário, utilizando a estrutura de repetição `while`.
 
 O sistema recebe um valor numérico e exibe, de forma dinâmica, a tabuada de 1 até 10 sem a necessidade de recarregar a página.
@@ -23,10 +27,10 @@ Este projeto tem como finalidade:
 
 O usuário:
 
-1. Digita um número no campo de entrada
-2. Clica no botão **Gerar com While**
-3. O sistema executa um laço `while` de 1 até 10
-4. A tabuada é exibida dinamicamente na tela
+1. Digita um número no campo de entrada  
+2. Clica no botão **Gerar com While**  
+3. O sistema executa um laço `while` de 1 até 10  
+4. A tabuada é exibida dinamicamente na tela  
 
 ---
 
@@ -95,11 +99,11 @@ function gerarTabuada() {
 
 O projeto possui:
 
-- Container centralizado
-- Paleta de cores em tons de vermelho e bege
-- Botão estilizado com efeito hover
-- Design simples e organizado
-- Interface intuitiva
+- Container centralizado  
+- Paleta de cores em tons de vermelho e bege  
+- Botão estilizado com efeito hover  
+- Design simples e organizado  
+- Interface intuitiva  
 
 ---
 
@@ -116,12 +120,12 @@ O projeto possui:
 
 ## 📚 Conceitos Trabalhados
 
-- Estruturas de repetição
-- Operadores de multiplicação
-- Conversão de tipos com `Number()`
-- Manipulação dinâmica de conteúdo
-- Eventos com `onclick`
-- Lógica de programação
+- Estruturas de repetição  
+- Operadores de multiplicação  
+- Conversão de tipos com `Number()`  
+- Manipulação dinâmica de conteúdo  
+- Eventos com `onclick`  
+- Lógica de programação  
 
 ---
 
